@@ -1,9 +1,8 @@
-#' SharkDemography.
-#'
-#' @name SharkDemography.
-#' @author Jonathan Smart
-#' @description A package to conduct Shark demographic analyses using Leslie matrix models.
-#' @docType package
+#' @keywords internal
+"_PACKAGE"
+
+## usethis namespace: start
+## usethis namespace: end
 NULL
 
 
