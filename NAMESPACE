@@ -2,6 +2,7 @@
 
 export("%>%")
 export(Calculate_demography)
+export(Estimate_Age_Selectivity)
 export(Estimate_eigenvectors)
 export(Estimate_mortality_dists)
 export(Simulate_AAFC)
