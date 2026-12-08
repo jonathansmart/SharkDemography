@@ -19,7 +19,7 @@ key for the length to age conversion. Default = 0.2.}
 }
 \value{
 A two element list with a dataframe summarising the selectivity-at-age (mean & 95% CIs)
-    and a vector with the age-at-maturity (mean & 95% CIs) of the simulations.
+    and a dataframe with the age-at-maturity (mean & 95% CIs) of the simulations.
 }
 \description{
 Estimate selectivity-at-age based on selectivity-at-length through Monte Carlo simulations

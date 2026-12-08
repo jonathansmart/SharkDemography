@@ -681,6 +681,7 @@ Calculate_demography <- function(data, AAFC = NULL, F. = 0, AALC = NULL, LenSel 
 #'
 #' @returns A two element list with a dataframe summarising the selectivity-at-age (mean & 95% CIs)
 #'     and a dataframe with the age-at-maturity (mean & 95% CIs) of the simulations.
+#' @importFrom stats pnorm
 #' @export
 
 Estimate_Age_Selectivity <- function(n = 1000, data, LenSel = NULL, ALK_CV = 0.2){
